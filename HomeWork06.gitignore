@@ -1,0 +1,43 @@
+# 虚拟环境
+venv/
+.env/
+.venv/
+
+# Python 编译文件
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyd
+*.pkl
+
+# 配置 & 凭据（包含你的 leap_config）
+leap_config.py
+*.ini
+*.cfg
+*.conf
+*.json
+
+# 日志文件
+*.log
+logs/
+log/
+
+# IDE / 编辑器配置
+.vscode/
+.idea/
+*.iml
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# Jupyter / 临时文件
+.ipynb_checkpoints/
+*.tmp
+*.swp
+*.swo
+
+# 输出文件（可按需保留/忽略）
+*.xlsx
+*.csv
